@@ -1,0 +1,79 @@
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.exp-card {
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid var(--glass-border);
+  transition: var(--transition-fast);
+}
+
+/* Hover effect to match other sections */
+.exp-card:hover {
+  background: var(--text-primary);
+}
+
+.exp-card:hover h3,
+.exp-card:hover .exp-company,
+.exp-card:hover .exp-duration,
+.exp-card:hover .exp-description {
+  color: var(--bg-dark);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.exp-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.exp-header h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-primary);
+}
+
+.exp-company {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.exp-duration {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 2px;
+}
+
+.exp-description {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 800px;
+}
+
+@media (max-width: 768px) {
+  .exp-header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}

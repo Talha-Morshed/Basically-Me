@@ -1,0 +1,115 @@
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.achievement-card {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-fast);
+  border-radius: 4px;
+}
+
+.achievement-card:hover {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+}
+
+.achievement-card:hover .achievement-title,
+.achievement-card:hover .achievement-rank,
+.achievement-card:hover .achievement-desc,
+.achievement-card:hover .achievement-date,
+.achievement-card:hover .achievement-badge {
+  color: var(--bg-dark);
+}
+
+.achievement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.achievement-badge {
+  font-size: 0.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+}
+
+.achievement-logo-link {
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+}
+
+.achievement-logo-link:hover {
+  color: var(--text-primary);
+  transform: scale(1.1);
+}
+
+.cf-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.achievement-card:hover .achievement-logo-link {
+  color: var(--bg-dark);
+}
+
+.achievement-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-rank {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.achievement-desc {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+
+.achievement-date {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-secondary);
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+  .achievement-card {
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .achievement-card {
+    padding: 2rem;
+  }
+}

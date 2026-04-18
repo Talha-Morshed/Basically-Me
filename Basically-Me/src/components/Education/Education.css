@@ -1,0 +1,94 @@
+.education-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.edu-card {
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid var(--glass-border);
+}
+
+.edu-header {
+  margin-bottom: 2rem;
+}
+
+.edu-title-group {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.edu-card:hover h3,
+.edu-card:hover .edu-duration,
+.edu-card:hover .degree,
+.edu-card:hover .cgpa,
+.edu-card:hover .cgpa-value,
+.edu-card:hover .achievements li,
+.edu-card:hover .achievements li::before {
+  color: var(--bg-dark);
+}
+
+.edu-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.edu-header h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.edu-duration {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.degree {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cgpa {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.cgpa-value {
+  color: #ffffff;
+  font-weight: 800;
+  margin-left: 0.5rem;
+}
+
+.achievements {
+  list-style-type: none;
+  padding: 0;
+}
+
+.achievements li {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 1rem;
+}
+
+.achievements li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--text-primary);
+}

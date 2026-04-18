@@ -1,0 +1,94 @@
+.navbar {
+  width: 100%;
+  padding: 2rem 0;
+  background: transparent;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  letter-spacing: 4px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  padding: 8px 0;
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.nav-links button::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--text-primary);
+  transition: var(--transition-fast);
+}
+
+.nav-links button.active {
+  color: var(--text-primary);
+}
+
+.nav-links button.active::after {
+  width: 100%;
+}
+
+.nav-links button:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 0;
+  }
+  .nav-container {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .nav-links {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    gap: 1.5rem;
+    justify-content: flex-start;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  .nav-links::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+  .nav-links button {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+}
